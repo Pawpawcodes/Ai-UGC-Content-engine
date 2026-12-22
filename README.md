@@ -1,6 +1,7 @@
 # AI UGC Content Engine - Multi Platform
 
 An n8n-powered automation workflow that generates professional UGC (User Generated Content) videos across multiple platforms (TikTok, Instagram, YouTube) using AI video generation.
+Doc: https://atlantic-wrist-6f5.notion.site/AI-UGC-Content-Engine-System-9c471bda22c74f369ad9b924983cc897
 
 ## 🎯 Overview
 
